@@ -13,7 +13,7 @@
 
 **Claude-powered reasoning · Quantitative signals · Hyperliquid API**
 
-</div>  
+</div>   
 
 ---
 

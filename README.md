@@ -1,42 +1,43 @@
-# ZENITH
+<div align="center">
 
-### Autonomous Trading Intelligence
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ZENITH&fontSize=70&fontAlignY=38&animation=fadeIn&fontColor=ffffff&color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" />
 
-Claude-powered reasoning. Quantitative intelligence. Hyperliquid API.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Autonomous+Trading+Intelligence;Claude-powered+Reasoning;Hyperliquid-native+Execution;Quantitative+Market+Intelligence" />
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-Powered-D97757?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hyperliquid-Execution-50E3C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/On--Chain-Intelligence-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Research-2563EB?style=for-the-badge" />
+</p>
+
+**Claude-powered reasoning · Quantitative signals · Hyperliquid API**
+
+</div>
 
 ---
 
 ## Overview
 
-Zenith is an experimental autonomous trading agent designed to operate across Hyperliquid and decentralized financial markets.
+Zenith is an experimental autonomous trading agent designed for Hyperliquid and blockchain-native financial markets.
 
-The system combines advanced large language model reasoning, quantitative modelling, reinforcement learning research, real-time market intelligence and programmatic execution.
+The architecture combines large language model reasoning, quantitative modelling, real-time market intelligence and programmatic execution.
 
-Rather than relying exclusively on predetermined trading rules, Zenith is designed to interpret evolving market conditions, formulate probabilistic hypotheses and dynamically adapt its strategies within predefined risk constraints.
+**Observe → Reason → Validate → Size → Execute → Monitor → Learn**
+
+---
 
 ## Core Architecture
 
 | Layer | Function |
 |---|---|
-| Cognitive Engine | Claude-powered reasoning and strategic decision-making |
-| Quantitative Engine | Statistical modelling and predictive analytics |
-| Intelligence Layer | Market data, sentiment and on-chain activity |
-| Execution Engine | Hyperliquid and blockchain-native execution |
-| Risk Engine | Independent exposure and capital management |
-| Memory Engine | Persistent knowledge and historical performance evaluation |
-
-## Agent Intelligence
-
-Zenith explores advanced artificial intelligence methodologies, including:
-
-- **Multi-agent reasoning** — Specialized agents independently evaluate market conditions, challenge hypotheses and validate opportunities.
-- **Reinforcement learning** — Strategy optimization through simulated environments and historical feedback.
-- **Retrieval-augmented generation (RAG)** — Contextual reasoning informed by historical market events, research and accumulated knowledge.
-- **Regime detection** — Identification of changing volatility, liquidity and market structures.
-- **Recursive strategy evaluation** — Continuous assessment and refinement of trading hypotheses.
-- **Probabilistic forecasting** — Decision-making under uncertainty.
-- **Persistent agent memory** — Retention of historical decisions, execution outcomes and strategy evaluations.
-- **Adversarial reasoning** — Independent evaluation of counterarguments and potential strategy failures.
+| Market Data | Hyperliquid market feeds and order book state |
+| Intelligence | On-chain activity and cross-market context |
+| Quantitative Engine | Feature extraction and probabilistic forecasting |
+| Cognitive Engine | Claude-powered strategic reasoning |
+| Execution Engine | Order routing and position management |
+| Risk Engine | Independent capital and exposure constraints |
+| Memory Engine | Persistent decision and performance history |
 
 ## System Architecture
 
@@ -47,9 +48,12 @@ Zenith explores advanced artificial intelligence methodologies, including:
                      │
       ┌──────────────┼──────────────┐
       │              │              │
- Market Data    On-Chain Data    Sentiment
+ Hyperliquid      On-Chain       Sentiment
+ Market Data        Data          / News
       │              │              │
       └──────────────┼──────────────┘
+                     │
+             FEATURE ENGINEERING
                      │
             QUANTITATIVE ENGINE
                      │
@@ -63,51 +67,204 @@ Zenith explores advanced artificial intelligence methodologies, including:
                      │
              EXECUTION ENGINE
                      │
-        HYPERLIQUID / BLOCKCHAIN
+               HYPERLIQUID API
                      │
             PERFORMANCE FEEDBACK
                      │
              PERSISTENT MEMORY
 ```
 
-## Hyperliquid Integration
+---
 
-Hyperliquid serves as Zenith's intended primary execution environment for decentralized derivatives trading.
+## Hyperliquid Stack
 
-The integration is designed to support:
+Hyperliquid serves as the primary intended execution environment.
 
-- Real-time order book analysis.
-- Market microstructure modelling.
-- Funding rate arbitrage research.
-- Open interest and liquidation analysis.
-- Programmatic order execution.
-- Dynamic position management.
-- Portfolio-level exposure monitoring.
-- Execution latency and slippage optimization.
+### Market Data
+
+- WebSocket market data ingestion
+- L2 order book analysis
+- Trade flow and volume imbalance
+- Open interest monitoring
+- Funding rate analysis
+- Mark and oracle price divergence
+- Order book depth and liquidity profiling
+- Realized volatility
+
+### Execution
+
+- Signed exchange actions
+- API wallet authorization
+- Limit and trigger orders
+- IOC, GTC and ALO order types
+- Reduce-only execution
+- Dynamic position sizing
+- Order cancellation and modification
+- Fill reconciliation
+- Slippage-aware execution
+- Nonce management
+
+### Infrastructure
+
+| Component | Purpose |
+|---|---|
+| WebSocket API | Real-time market subscriptions |
+| Info API | Market and account state |
+| Exchange API | Signed trading operations |
+| HyperCore | Order book and trading infrastructure |
+| HyperEVM | On-chain application intelligence |
+| Testnet | Execution testing and validation |
+
+---
+
+## Agent Intelligence
+
+| Methodology | Application |
+|---|---|
+| Multi-Agent Reasoning | Independent strategy evaluation |
+| Reinforcement Learning | Simulated strategy optimization |
+| RAG | Contextual market intelligence |
+| Bayesian Inference | Probabilistic decision-making |
+| Regime Detection | Dynamic market classification |
+| Adversarial Reasoning | Identification of invalid assumptions |
+| Persistent Memory | Historical decision retrieval |
+| Recursive Evaluation | Iterative strategy refinement |
+
+### Agent Orchestration
+
+```text
+             MARKET STATE
+                  │
+     ┌────────────┼────────────┐
+     │            │            │
+   BULL         BEAR         QUANT
+   AGENT        AGENT        AGENT
+     │            │            │
+     └────────────┼────────────┘
+                  │
+          REASONING ENGINE
+                  │
+             RISK AGENT
+                  │
+         DETERMINISTIC CHECKS
+                  │
+         EXECUTE / REJECT
+```
+
+---
+
+## Strategy Research
+
+- Momentum and trend following
+- Statistical mean reversion
+- Order book imbalance
+- Funding rate dislocations
+- Cross-asset relative strength
+- Volatility regime transitions
+- Liquidity and market microstructure
+- Basis and market-neutral strategies
+
+Strategies are evaluated against market conditions, transaction costs and predefined risk constraints.
 
 ## On-Chain Intelligence
 
-Zenith incorporates blockchain activity as an additional layer of market intelligence.
+- Stablecoin liquidity flows
+- Wallet activity and positioning
+- Cross-chain capital migration
+- HyperEVM activity
+- DEX volume and liquidity
+- Collateral movements
+- Protocol-level economic activity
 
-- Wallet activity and capital flows.
-- Stablecoin liquidity movements.
-- Cross-chain asset flows.
-- Large-holder positioning.
-- Decentralized exchange activity.
-- Protocol-level economic activity.
-- Collateral movements and liquidation risk.
-- Emerging ecosystem and liquidity trends.
+## Risk Engine
 
-The objective is to contextualize market movements within the broader distribution of capital across decentralized financial infrastructure.
+Risk constraints operate independently of the Claude reasoning layer.
 
-## Adaptive Learning
+- Maximum position exposure
+- Portfolio drawdown thresholds
+- Leverage restrictions
+- Liquidation distance monitoring
+- Volatility-adjusted sizing
+- Stale market data rejection
+- Execution circuit breakers
+- Restricted wallet permissions
+- Emergency kill switch
 
-Zenith separates strategy development from live execution.
+**The agent proposes. The risk engine authorizes.**
 
-Historical replay, simulated execution and walk-forward validation provide environments for evaluating new strategies before capital deployment.
+---
 
-The research architecture explores:
+## Research & Evaluation
 
-- Reinforcement learning environments.
-- Bayesian strategy optimization.
-- Adversarial market
+```text
+Historical Data
+      │
+Market Replay
+      │
+Strategy Simulation
+      │
+Walk-Forward Validation
+      │
+Paper Trading
+      │
+Testnet Execution
+      │
+Controlled Deployment
+      │
+Performance Attribution
+```
+
+### Evaluation Metrics
+
+| Metric | Objective |
+|---|---|
+| Sharpe Ratio | Risk-adjusted performance |
+| Sortino Ratio | Downside-adjusted performance |
+| Maximum Drawdown | Capital preservation |
+| Expectancy | Average strategy outcome |
+| Slippage | Execution efficiency |
+| Adverse Selection | Fill quality |
+| Funding Costs | Position carrying efficiency |
+| Regime Performance | Strategy robustness |
+
+---
+
+## Development Roadmap
+
+- [ ] Hyperliquid market data infrastructure
+- [ ] Quantitative feature pipeline
+- [ ] Claude agent orchestration
+- [ ] Multi-agent reasoning framework
+- [ ] Deterministic risk engine
+- [ ] Hyperliquid execution module
+- [ ] Historical market replay
+- [ ] Reinforcement learning environment
+- [ ] HyperEVM intelligence integration
+- [ ] Controlled autonomous deployment
+
+---
+
+## Resources
+
+- [Hyperliquid](https://hyperliquid.xyz/)
+- [Hyperliquid API Documentation](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api)
+- [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk)
+- [Anthropic](https://www.anthropic.com/)
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:7c3aed,50:06b6d4,100:22c55e" width="100%" />
+
+### Z E N I T H
+
+**Artificial Intelligence × Decentralized Markets**
+
+*Observe. Reason. Execute. Evolve.*
+
+Experimental research infrastructure. No guarantee of profitability.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" />
+
+</div>

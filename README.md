@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ZENITH&fontSize=70&fontAlignY=38&animation=fadeIn&fontColor=ffffff&color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" />
+<img src="./assets/zenith-banner.png" alt="ZENITH — autonomous trading intelligence" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Autonomous+Trading+Intelligence;Claude-powered+Reasoning;Hyperliquid-native+Execution;Quantitative+Market+Intelligence" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2500&amp;pause=1000&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Autonomous+Trading+Intelligence;Claude-powered+Reasoning;Hyperliquid-native+Execution;Quantitative+Market+Intelligence" alt="Autonomous trading intelligence" />
 
 <p>
-  <img src="https://img.shields.io/badge/Claude-Powered-D97757?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hyperliquid-Execution-50E3C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/On--Chain-Intelligence-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Research-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude-Powered-D97757?style=for-the-badge" alt="Claude powered" />
+  <img src="https://img.shields.io/badge/Hyperliquid-Execution-50E3C2?style=for-the-badge" alt="Hyperliquid execution" />
+  <img src="https://img.shields.io/badge/On--Chain-Intelligence-7C3AED?style=for-the-badge" alt="On-chain intelligence" />
+  <img src="https://img.shields.io/badge/Status-Research-2563EB?style=for-the-badge" alt="Research status" />
 </p>
 
 **Claude-powered reasoning · Quantitative signals · Hyperliquid API**
@@ -96,7 +96,7 @@ Hyperliquid serves as the primary intended execution environment.
 - Signed exchange actions
 - API wallet authorization
 - Limit and trigger orders
-- IOC, GTC and ALO order types
+- IOC, GTC and ALO time-in-force options
 - Reduce-only execution
 - Dynamic position sizing
 - Order cancellation and modification
@@ -255,14 +255,16 @@ Performance Attribution
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:7c3aed,50:06b6d4,100:22c55e" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=2&amp;color=0:7c3aed,50:06b6d4,100:22c55e" width="100%" alt="" />
 
 ### Z E N I T H
 
-**Artificial Intelligence × Money Markets**
+**Artificial Intelligence × Decentralized Markets**
+
+*Observe. Reason. Execute. Evolve.*
 
 Experimental research infrastructure. No guarantee of profitability.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" alt="" />
 
 </div>

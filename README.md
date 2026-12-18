@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/Claude-Powered-D97757?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hyperliquid-Execution-50E3C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/On--Chain-Intelligence-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Frontier-Intelligence-7C3AED?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Research-2563EB?style=for-the-badge" />
 </p>
 

@@ -259,9 +259,7 @@ Performance Attribution
 
 ### Z E N I T H
 
-**Artificial Intelligence × Decentralized Markets**
-
-*Observe. Reason. Execute. Evolve.*
+**Artificial Intelligence × Money Markets**
 
 Experimental research infrastructure. No guarantee of profitability.
 

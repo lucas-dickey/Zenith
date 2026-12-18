@@ -2,7 +2,7 @@
 
 ### Autonomous Trading Intelligence
 
-Claude-powered reasoning. Quantitative intelligence. Blockchain-native execution.
+Claude-powered reasoning. Quantitative intelligence. Hyperliquid API.
 
 ---
 

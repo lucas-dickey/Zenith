@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=ZENITH&fontSize=70&fontAlignY=38&animation=fadeIn&fontColor=ffffff&color=0:0f172a,25:1d4ed8,50:7c3aed,75:06b6d4,100:22c55e" />
+<img src="https://i.ibb.co/0RdQSNvv/zenith-banner.png" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Autonomous+Trading+Intelligence;Claude-powered+Reasoning;Hyperliquid-native+Execution;Quantitative+Market+Intelligence" />
 

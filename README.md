@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="https://i.ibb.co/Cst5WGL1/zenith-banner.png?v=2" alt="Zenith" width="300" />
+<img width="1437" height="315" alt="zenith-banner" src="https://github.com/user-attachments/assets/a35fabcb-2e66-4564-9498-4027ff01b2d0" />
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Autonomous+Trading+Intelligence;Claude-powered+Reasoning;Hyperliquid-native+Execution;Quantitative+Market+Intelligence" />
